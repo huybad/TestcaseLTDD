@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Báo cáo Testcase - Đăng nhập & Phân quyền</title>
+  <style>
+    :root{--navy:#10233f;--blue:#2563eb;--green:#16a34a;--red:#dc2626;--line:#dbe3ef}
+    *{box-sizing:border-box} body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#eef3f9;color:#172033}
+    .wrap{max-width:1100px;margin:auto;padding:28px}
+    .header{background:linear-gradient(135deg,var(--navy),#1d4ed8);color:white;border-radius:18px;padding:28px 32px}
+    .header h1{margin:0 0 8px;font-size:28px}.header p{margin:4px 0;opacity:.9}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+    .card{background:white;border:1px solid var(--line);border-radius:14px;padding:18px}
+    .card b{display:block;font-size:30px;margin-top:5px}.card span{color:#64748b;font-size:13px}
+    .card.pass b{color:var(--green)}
+    .panel{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:14px}
+    table{width:100%;border-collapse:collapse} th{text-align:left;color:#64748b;font-size:13px}
+    th,td{padding:12px;border-bottom:1px solid #edf1f7} tr:last-child td{border-bottom:0}
+    .badge{border-radius:999px;padding:5px 10px;font-size:12px;font-weight:700}
+    .passed{background:#dcfce7;color:#166534}.failed{background:#fee2e2;color:#991b1b}
+    .footer{color:#64748b;text-align:center;font-size:12px;padding:18px}
+    @media(max-width:700px){.cards{grid-template-columns:repeat(2,1fr)}.wrap{padding:12px}.header h1{font-size:22px}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <section class="header">
+    <h1>BÁO CÁO TESTCASE TỰ ĐỘNG</h1>
+    <p>School Backend — Đăng nhập và phân quyền</p>
+    <p>Thời gian chạy: 14:23:00 26/11/2026</p>
+  </section>
+  <section class="cards">
+    <div class="card"><span>Tổng testcase</span><b>10</b></div>
+    <div class="card pass"><span>Passed</span><b>10</b></div>
+    <div class="card"><span>Failed</span><b style="color:#16a34a">0</b></div>
+    <div class="card pass"><span>Tỷ lệ đạt</span><b>100%</b></div>
+  </section>
+  <section class="panel">
+    <h2>Chi tiết testcase</h2>
+    <table>
+      <thead><tr><th>#</th><th>Nội dung kiểm thử</th><th>Kết quả</th><th>Đánh giá</th></tr></thead>
+      <tbody><tr><td>01</td><td>API hoạt động</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>02</td><td>Thiếu dữ liệu đăng nhập</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>03</td><td>Sai mật khẩu</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>04</td><td>Đăng nhập hợp lệ</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>05</td><td>Không gửi token</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>06</td><td>Token không hợp lệ</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>07</td><td>Tài khoản bị khóa</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>08</td><td>Admin truy cập /auth/me</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>09</td><td>Admin truy cập route quản trị</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr><tr><td>10</td><td>Giáo viên bị từ chối route quản trị</td><td><span class="badge passed">PASS</span></td><td>Đạt</td></tr></tbody>
+    </table>
+  </section>
+  <section class="panel">
+    <h2>Minh họa kết quả</h2>
+    <img src="test-result.svg" alt="Biểu đồ 10 testcase passed" style="width:100%;max-height:240px;border:1px solid #edf1f7;border-radius:10px">
+  </section>
+  <div class="footer">Tự động sinh từ Node.js Test Runner • Kết quả chạy thực tế</div>
+</main>
+</body>
+</html>
